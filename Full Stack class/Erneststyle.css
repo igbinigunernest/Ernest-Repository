@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Styled Page</title>
+    <style>
+        h1 {
+            color: blue;
+            font-size: 36px;
+        }
+        p {
+            color: green;
+            font-family: Arial;
+        }
+    </style>
+</head>
+<body>
+    <h1>Welcome to My Website</h1>
+    <p>This text will be green and in Arial font!</p>
+</body>
+</html>
